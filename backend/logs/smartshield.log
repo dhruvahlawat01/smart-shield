@@ -1,0 +1,5 @@
+2026-03-22 12:05:16,009 [INFO] SmartShield.Database: Database initialised at f:\down\files\smartshield\backend\data\smartshield.db
+2026-03-22 12:05:16,028 [INFO] SmartShield.Main: SmartShield monitoring engine started.
+2026-03-22 12:05:16,435 [INFO] SmartShield.Main: SmartShield API server listening on http://127.0.0.1:8765
+2026-03-22 12:05:17,927 [WARNING] SmartShield.BehaviourAnalyser: High process spawn rate: 198 new procs
+2026-03-22 12:50:21,297 [WARNING] SmartShield.BehaviourAnalyser: Network exfil spike: 14.62 MB sent
